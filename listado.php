@@ -19,7 +19,7 @@
         mostrarEstudiantes($estudiantes);
     } catch (Exception $e) {
       //  error_log("Error al obtener los estudiantes: " . $e->getMessage());
-      echo "<p>Error al obtener los estudiantes: " . htmlspecialchars($e->getMessage()) . "</p>";
+    //  echo "<p>Error al obtener los estudiantes: " . htmlspecialchars($e->getMessage()) . "</p>";
         echo "<p>Error al obtener los estudiantes: </p>";
     }
 
