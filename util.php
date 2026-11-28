@@ -1,20 +1,20 @@
 <?php
 
 
-function buscarUsuario(PDO $conexion, string $email): array|false {
-    $sql = "SELECT email, password
-            FROM usuarios
-            WHERE email = '$email'
-            AND rol = 'estudiante'
-            AND activo = 1";
+// function buscarUsuario(PDO $conexion, string $email): array|false {
+//     $sql = "SELECT email, password
+//             FROM usuarios
+//             WHERE email = '$email'
+//             AND rol = 'estudiante'
+//             AND activo = 1";
 
-    $stmt = $conexion->prepare($sql);
+//     $stmt = $conexion->prepare($sql);
     
-    return $stmt->fetch(PDO::FETCH_ASSOC);
-}
+//     return $stmt->fetch(PDO::FETCH_ASSOC);
+// }
 
 
-function buscarUsuarioSol(PDO $conexion, string $email): array|false {
+function buscarUsuario(PDO $conexion, string $email): array|false {
   $sql = "SELECT email, password
             FROM usuarios
             WHERE email = ?

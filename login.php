@@ -19,7 +19,7 @@
 
         try {
             $con = getConnection();
-            $resultado_login = buscarUsuarioSol($con, $email);
+            $resultado_login = buscarUsuario($con, $email);
 
             if (!empty($resultado_login)) {
                 //continuar con la verificación de la contraseña
